@@ -1,0 +1,15 @@
+{
+  "name": "project-workflow",
+  "description": "Skills and an agent for project context, summaries, and repository-scoped TODO files.",
+  "version": "1.0.0",
+  "keywords": [
+    "workflow",
+    "todo",
+    "project-context",
+    "summaries"
+  ],
+  "author": {
+    "name": "Marcos Paulo de Almeida Lima"
+  },
+  "license": "MIT"
+}

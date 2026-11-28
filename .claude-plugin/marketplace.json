@@ -1,0 +1,22 @@
+{
+  "name": "marcos-paulo-plugins",
+  "description": "Plugins genéricos para agentes de código (Claude Code, GitHub Copilot CLI e outros).",
+  "owner": {
+    "name": "Marcos Paulo de Almeida Lima"
+  },
+  "metadata": {
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "project-workflow",
+      "description": "Skills and an agent for project context, summaries, and repository-scoped TODO files.",
+      "version": "1.0.0",
+      "source": "./plugins/project-workflow",
+      "author": {
+        "name": "Marcos Paulo de Almeida Lima"
+      },
+      "license": "MIT"
+    }
+  ]
+}
