@@ -21,6 +21,14 @@ copilot plugin disable project-workflow
 copilot plugin enable project-workflow
 ```
 
+## Memória da sessão
+
+- A skill `salvar-memoria` grava `memoria_sessao.md` no diretório em que a sessão foi iniciada.
+- A skill `ler-contexto-projeto` lê esse arquivo antes dos outros documentos.
+- O arquivo é texto simples. Qualquer ferramenta lê.
+- Ele guarda decisões, estado, preferências e armadilhas. Não guarda senha nem dado pessoal.
+- Se o diretório for um repositório git, considere pôr `memoria_sessao.md` no `.gitignore`.
+
 ## Compatibilidade
 
 Uma estrutura só serve às duas ferramentas:
